@@ -31,12 +31,6 @@ The workflow is simple and designed to be invisible.
 * Windows 10 or newer.
 * .NET Desktop Runtime (The installer will typically prompt you if it's missing).
 
-### Installation
-1.  Go to the **[Releases](https://github.com/your-username/your-repo/releases)** page of this repository.
-2.  Download the latest `.zip` file.
-3.  Extract the contents to a folder on your computer.
-4.  Run `TranslateAsYouType.exe`.
-
 ## ⚙️ Configuration Guide
 
 All settings are configured from the main window:
